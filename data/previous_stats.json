@@ -2,27 +2,27 @@
   "game_name": "Roleplay Valoria [Uji Beta] ",
   "place_id": 76195696151145,
   "universe_id": 9748409485,
-  "active_players": 34,
-  "total_visits": 183031,
-  "favorites": 265,
+  "active_players": 70,
+  "total_visits": 183471,
+  "favorites": 267,
   "max_players_per_server": 80,
-  "likes": 289,
+  "likes": 291,
   "public_servers": 2,
-  "players_in_listed_servers": 30,
+  "players_in_listed_servers": 67,
   "pages_checked": 1,
   "pagination_complete": true,
   "server_list": [
     {
-      "server_id": "1513c484-0887-4b68-a106-d8c58d0c858a",
-      "players": 17,
+      "server_id": "5647e1d8-bed9-41bd-bf74-db3a28f64302",
+      "players": 63,
       "max_players": 80,
-      "occupancy": 21.25
+      "occupancy": 78.75
     },
     {
-      "server_id": "5647e1d8-bed9-41bd-bf74-db3a28f64302",
-      "players": 13,
+      "server_id": "2b304279-612e-4b5e-9068-393c19957e4a",
+      "players": 4,
       "max_players": 80,
-      "occupancy": 16.25
+      "occupancy": 5.0
     }
   ]
 }
